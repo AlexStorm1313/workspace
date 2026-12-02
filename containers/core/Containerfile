@@ -104,6 +104,8 @@ RUN umask 0002 && \
 RUN umask 0002 && npx --yes skills add juliobsz/skills --global --agent universal --skill '*' --yes
 RUN umask 0002 && npx --yes skills add payloadcms/skills --global --agent universal --skill '*' --yes
 RUN umask 0002 && npx --yes skills add https://github.com/anthropics/skills --global --agent universal --skill frontend-design --yes
+RUN umask 0002 && npx --yes skills add https://github.com/anthropics/skills --global --agent universal --skill frontend-design webapp-testing --yes
+RUN umask 0002 && npx --yes skills add https://github.com/vercel-labs/agent-skills --global --agent universal --skill vercel-react-best-practices vercel-composition-patterns --yes
 
 # SHELL setup
 RUN echo 'alias opencode="bunx --bun opencode"' >> ${HOME}/.bashrc
